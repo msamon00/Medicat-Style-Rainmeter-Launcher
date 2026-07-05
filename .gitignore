@@ -1,0 +1,7 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rainmeter runtime state (per-user window positions, not part of the skin itself)
+*.ini.bak
